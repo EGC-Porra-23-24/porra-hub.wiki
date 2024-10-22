@@ -35,4 +35,4 @@
 ### Acta 2024-02
 * Asistentes: Alberto, Jorge, Ignacio, Manuel, Pablo
 * Acuerdos tomados:
-    * Selección de workflows. Se han seleccionado las tareas que va a realizazr cada integrante del grupo.
+    * Selección de work items. Se han seleccionado las tareas que va a realizazr cada integrante del grupo.
