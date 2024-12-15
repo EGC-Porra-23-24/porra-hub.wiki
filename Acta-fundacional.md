@@ -30,7 +30,7 @@ El siguiente documento tiene como objetivo mostrar las técnicas para la estruct
 - **Advanced models search** (HIGH):
 - **Download all** (MEDIUM):
 - **Upload from GitHub / Zip** (MEDIUM):
-- **Sign up validation** (LOW):
+- **Sign up validation** (LOW): Verificación de email en la que un usuario tendrá que usar un link enviado por correo para poder registrarse en el sistema
 
 ## Estructura organizacional
 
