@@ -158,7 +158,7 @@ Para la creación de nuevas ramas se seguirá el siguiente patrón:
 
 Siendo tipo cualquiera de los posibles tipos de issues que hay en el proyecto previamente explicados.
 
-### Pull requests
+### Política de Pull requests
 
 Las Pull Requests únicamente requerirán de título, el cual debe ser el mismo que la issue a la que pone solución. Opcionalmente, se podrá añadir una descripción. Para analizar las Pull Requests se utilizará la aplicación de GitHub [CodiumAI PR-Agent (Free)](https://github.com/Codium-ai/pr-agent), que se encargará de realizar la descripción de los cambios producidos y mostrará otra información relevante como una estimación de esfuerzo y un score, además de proponer posibles cambios.
 
