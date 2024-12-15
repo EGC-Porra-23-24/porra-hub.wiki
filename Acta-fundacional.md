@@ -162,6 +162,11 @@ Siendo tipo cualquiera de los posibles tipos de issues que hay en el proyecto pr
 
 Las Pull Requests únicamente requerirán de título, el cual debe ser el mismo que la issue a la que pone solución. Opcionalmente, se podrá añadir una descripción. Para analizar las Pull Requests se utilizará la aplicación de GitHub [CodiumAI PR-Agent (Free)](https://github.com/Codium-ai/pr-agent), que se encargará de realizar la descripción de los cambios producidos y mostrará otra información relevante como una estimación de esfuerzo y un score, además de proponer posibles cambios.
 
+### Política de workflows
+
+![imagen](https://github.com/user-attachments/assets/e4d51231-dc36-4b62-af52-34ad07a64d36)
+
+
 ### Política de versionado
 
 A continuación se definen las reglas para la numeración y el mantenimiento de versiones del proyecto. La versión se expresará en formato **`X.Y.Z`**, donde:
