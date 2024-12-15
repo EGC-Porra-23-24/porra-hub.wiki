@@ -4,29 +4,54 @@
 * Asignatura: Evolución y gestión de la configuración
 
 ## Miembros del grupo
-| Apellidos, Nombre           | Horas | Commits | LoC | Test | Issues | Work Item |
-|-----------------------------|-------|---------|-----|------|--------|-----------|
-| Escobar Sánchez, Alberto    |       |         |     |      |        | Sign up validation |
-| Gómez de Tovar, Jorge       |       |         |     |      |        | Upload from GitHub / Zip |
-| González González, Ignacio  |       |         |     |      |        | Create communities |
-| Orta Pérez, Manuel          |       |         |     |      |        | Download all |
-| Rufián Jiménez, Pablo       |       |         |     |      |        | Fakenodo |
+| Apellidos, Nombre           | UVUS       | Commits | LoC | Test | Issues | Work Item |
+|-----------------------------|------------|---------|-----|------|--------|-----------|
+| Escobar Sánchez, Alberto    | albescan1  |         |     |      |        | Sign up validation |
+| Gómez de Tovar, Jorge       | jorgomde   |         |     |      |        | Upload from GitHub / Zip |
+| González González, Ignacio  | igngongon2 |         |     |      |        | Create communities |
+| Orta Pérez, Manuel          | manortper1 |         |     |      |        | Download all |
+| Rufián Jiménez, Pablo       | pabrifjim  |         |     |      |        | Advanced models search |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
-* **Horas**: número de horas empleadas en el proyecto
-* **Commits**: solo contar los commits hechos por miembros del equipo, no lo commits previos
-* **LoC** (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
-* **Test**: solo contar los test realizados por el equipo nuevos
-* **Issues**: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
-* **Work Item**: principal WI del que se ha hecho cargo el miembro del proyecto
-
+* **Horas**: Número de horas empleadas en el proyecto.
+* **Commits**: Solo contar los commits hechos por miembros del equipo, no los commits previos.
+* **LoC** (líneas de código): Solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros.
+* **Test**: Solo contar los tests realizados por el equipo, nuevos.
+* **Issues**: Solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo.
+* **Work Item**: Principal WI del que se ha hecho cargo el miembro del proyecto.
 
 ## Resumen ejecutivo
 
-El siguiente documento tiene como objetivo mostrar las técnicas para la gestión de la configuración que se llevarán a cabo durante el desarrollo del proyecto. 
+El siguiente documento tiene como objetivo mostrar las técnicas para la estructura organizacional y para la gestión de la configuración que se llevarán a cabo durante el desarrollo del proyecto.
+
+## Work Items a implementar
+- **Create communities** (HIGH): Posibilidad de listar, ver, buscar, crear, editar y borrar comunidades, y la posibilidad de asignarlas a un dataset cuando se vaya a subir el mismo. Funcionalidad sobre unirse y abandonar una comunidad, así como aceptar o rechazar solicitudes de unión.
+- **Advanced models search** (HIGH):
+- **Download all** (MEDIUM):
+- **Upload from GitHub / Zip** (MEDIUM):
+- **Sign up validation** (LOW):
+
+## Estructura organizacional
+
+Se distinguen tres tipos de roles dentro del proyecto: Coordinador, Desarrollador y QA, pudiendo pertenecer o tener responsabilidades dentro de varios roles a la vez.
+
+- **Coordinador**: Encargado de realizar reuniones y asegurar el cumplimiento de la metodología de trabajo.
+- **Desarrollador**: Encargados de implementar el código, resolver errores y cumplir con las funcionalidades definidas.
+- **QA**: Asegura la calidad del producto realizando pruebas y reportando errores.
+
+| Apellidos, Nombre           | Coordinador | Desarrollador | QA |
+|-----------------------------|-------------|---------------|----|
+| Escobar Sánchez, Alberto    |             | X             | X  |
+| Gómez de Tovar, Jorge       |             | X             | X  |
+| González González, Ignacio  | X           | X             | X  |
+| Orta Pérez, Manuel          |             | X             | X  |
+| Rufián Jiménez, Pablo       |             | X             | X  |
 
 ## Gestión de la configuración
+
+El código se almacenará en GitHub. Todo el equipo tendrá acceso al repositorio con permisos suficientes para poder realizar sus tareas. Se creará una organización que albergará el repositorio con el código, y, a su vez, se creará un Project para poder ver las tareas que va realizando cada integrante del equipo.  
+El repositorio será un fork del repositorio [EGCETSII/uvlhub](https://github.com/EGCETSII/uvlhub), al cual se le propondrán diferentes mejoras y cambios para mejorarlo.
 
 ### Estándares de código
 
@@ -39,89 +64,135 @@ El siguiente documento tiene como objetivo mostrar las técnicas para la gestió
 - El código debe estar en **inglés**.
 - Respetar la **tabulación** adecuada.
 
-
 ### Política de commits
 
-#### Feat (Funcionalidades nuevas):
-Utiliza el prefijo Feat: para cualquier nuevo desarrollo que agregue una funcionalidad al proyecto.
-###### Formato: feat(módulo): <descripción breve y precisa de la nueva funcionalidad>
-###### Ejemplo:
-    feat(auth): Agregar autenticación de usuario con JWT
+Se utilizará la especificación de commits de [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) para hacer los mensajes de commits de manera estructurada y estándar. La estructura sigue el siguiente formato:
+
+    <tipo>(<módulo de trabajo>): <descripción breve>
+    <LINEA EN BLANCO>
+    <cuerpo opcional del mensaje>
+    <LINEA EN BLANCO>
+    <footer opcional>
+
+Los principales tipos de commits que se utilizarán durante el desarrollo del proyecto serán los siguientes:
+
+**Feat (Funcionalidades nuevas)**:  
+Utiliza el prefijo `feat:` para cualquier nuevo desarrollo que agregue una funcionalidad al proyecto.  
+> **Formato: feat(módulo): <descripción breve y precisa de la nueva funcionalidad>**
+
+Ejemplo:
+
+    feat(auth): Agregar autenticación de usuario con JWT  
     feat(explore): Implementar componente de búsqueda avanzada
-#### Fix (Correcciones de Bugs):
-Utiliza el prefijo Fix: para corregir errores o problemas en el código que no estaban funcionando correctamente.
-###### Formato: fix(módulo): <descripción breve del error corregido>
-###### Ejemplo:
-    fix(auth): Corregir error de carga en el formulario de registro
+
+**Fix (Correcciones de Bugs)**:  
+Utiliza el prefijo `fix:` para corregir errores o problemas en el código que no estaban funcionando correctamente.  
+> **Formato: fix(módulo): <descripción breve del error corregido>**
+
+Ejemplo:
+
+    fix(auth): Corregir error de carga en el formulario de registro  
     fix(billing): Arreglar cálculo incorrecto en el módulo de facturación
-#### Config (Configuraciones):
-Utiliza el prefijo Config: para cambios en la configuración del entorno, archivos de dependencias, ajustes en el CI/CD, o configuraciones generales del proyecto.
-###### Formato: Config(módulo): <descripción breve del cambio de configuración>
-###### Ejemplo:
-    config(fakenodo): Actualizar versión de fakenodo
-    config(workflow): Ajustar configuración de uvlhub para reglas más estrictas
+
+**Chore (Configuraciones)**:  
+Utiliza el prefijo `chore:` para cambios en la configuración del entorno, archivos de dependencias, ajustes en el CI/CD, o configuraciones generales del proyecto.  
+> **Formato: chore(módulo): <descripción breve del cambio de configuración>**
+
+Ejemplo:
+
+    chore(fakenodo): Actualizar versión de fakenodo  
+    chore(workflow): Ajustar configuración de uvlhub para reglas más estrictas
+
 #### Reglas Generales para los Mensajes de Commits:
 
-Los mensajes deben ser cortos y descriptivos, explicando claramente qué se ha hecho en el commit sin detalles técnicos extensos.
+- Los mensajes deben ser cortos y descriptivos, explicando claramente qué se ha hecho en el commit sin detalles técnicos extensos.
+- Si el cambio afecta múltiples áreas (e.g., una nueva funcionalidad que también corrige un bug), usa los prefijos combinados: `Feat/Fix:`.
+- Si es necesario, agrega una descripción más larga debajo del mensaje principal para detalles técnicos o contextuales.
 
-Si el cambio afecta múltiples áreas (e.g., una nueva funcionalidad que también corrige un bug), usa los prefijos combinados: Feat/Fix:.
+Ejemplo de un commit más completo:
 
-Si es necesario, agrega una descripción más larga debajo del mensaje principal para detalles técnicos o contextuales.
-###### Ejemplo de un commit más completo:
     feat(explore): Agregar endpoint para la búsqueda de productos
 
     - Implementa lógica de búsqueda en base a nombre y categoría
     - Agrega paginación a los resultados
-    
+
 Este esquema permite mantener un historial de commits limpio y estructurado, haciendo que la revisión y el seguimiento de los cambios sea más sencillo.
 
 ### Política de issues
+
 La política de asignación de issues establece que cada tarea debe estar asociada a una única issue que corresponda a una funcionalidad específica. Cada issue debe incluir una descripción de la funcionalidad a desarrollar y los criterios de aceptación. La asignación de un responsable por issue asegura que siempre haya una persona encargada de la tarea.
 
-En caso de tareas complejas, se recomienda dividirlas en issues más pequeñas para garantizar que cada una se pueda completar en un plazo razonable, por último, una issue será cerrada cuando se cumplan los criterios de aceptación y haya sido revisada.
+En caso de tareas complejas, se recomienda dividirlas en issues más pequeñas para garantizar que cada una se pueda completar en un plazo razonable. Por último, una issue será cerrada cuando se cumplan los criterios de aceptación y haya sido revisada.
 
-Una de las ventajas de esta política es que aporta claridad, ya que cada issue se asocia a una tarea específica, lo que facilita el seguimiento. Al tener un responsable asignado, se asegura que siempre haya alguien encargado de la tarea. Además, dividir tareas complejas en issues más pequeñas ayuda a avanzar de manera más ordenada.
+Se destacan 5 tipos de issues distintas:
 
-Por otro lado, una desventaja es que una excesiva fragmentación puede complicar la visión general del proyecto. Gestionar muchas issues pequeñas también puede aumentar la carga de trabajo. Además, las dependencias entre tareas pueden generar retrasos si una issue no puede cerrarse hasta que otra esté completada.
+- **Configuration**: Issue diseñada para cambios en la configuración del proyecto.
+- **Feat**: Issue diseñada para añadir nueva funcionalidad al proyecto.
+- **Test**: Issue diseñada para agregar o mejorar pruebas del proyecto.
+- **Fix**: Issue diseñada para reportar un error en el proyecto.
+- **Documentation**: Issue diseñada para crear, actualizar o mejorar la documentación.
+
+Cada tipo de issue tiene distintos campos los cuales se deben rellenar lo mejor y con el mayor detalle posible a la hora de crearla para facilitar el trabajo del resto de los integrantes del equipo.
+
+#### Issues en el Project
+
+Como se ha mencionado previamente, este proyecto utilizará los Projects de GitHub para gestionar mejor las incidencias. Con Project podemos planificar y rastrear el progreso de nuestras incidencias.  
+El Project estará formado por 4 columnas:
+
+- **No Status**: Utilizada para aquellas incidencias que no se han empezado a trabajar.
+- **In Progress**: Utilizada para aquellas incidencias que estén en progreso. Salvo excepciones, solo podrá haber una incidencia en In Progress por persona.
+- **In Review**: Utilizada para las incidencias que se encuentren acabadas y necesiten ser revisadas y aprobadas por otro integrante del grupo.
+- **Done**: Utilizada para las incidencias que hayan sido aprobadas y dadas como acabadas.
 
 ### Política de ramificación
 
-La política de ramificación a usar será GitHubFlow.
-
-El repositiorio empieza con una rama *main*. Por cada feature o issue se creará se crea una rama *feature* dedicada. Una vez la feature se halla completado o la issue esté resuelta, la rama main se fuciona con la rama *feature*, integrando los cambios y la rama feature es borrada.
+El repositorio empieza con una rama `main`. Por cada feature o issue se creará una rama dedicada. Una vez la feature esté completada o la issue esté resuelta, la rama `main` se fusionará con la rama dedicada, integrando los cambios y la rama será borrada.
 
 ![Alt text](https://miro.medium.com/v2/resize:fit:640/format:webp/0*rbfavU61xc3QKWgt.jpeg "GitHub Flow")
 
+Cada vez que se hace un *merge* desde `main`, se activa el mecanismo de integración continua (CI) y despliegue continuo (CD). Esta política asegura que cada feature esté completamente desarrollada antes de integrarse con producción, evitando posibles errores.
 
-Cada vez que se hace *merge* desde main, se activa el mecanismo de integración continua (CI) y despliege continuo (CD). Esta política asegura que cada feature este completamente desarollada antes de integrarse con producción, evitando posibles errores.
+Para la creación de nuevas ramas se seguirá el siguiente patrón:
 
-Esta política favorece el CD en constrate con GitFlow, no requiriendo revisión manual cada vez que se quiera subir una versión a la rama de producción. No obstante, no favorece la CI tanto como otras políticas como Trunk-Based, debido a cómo hay que esperar que cada feature esté completa antes de integrarse.
+> **Formato: tipo/título-de-la-issue**
 
+Siendo tipo cualquiera de los posibles tipos de issues que hay en el proyecto previamente explicados.
 
+### Pull requests
+
+Las Pull Requests únicamente requerirán de título, el cual debe ser el mismo que la issue a la que pone solución. Opcionalmente, se podrá añadir una descripción. Para analizar las Pull Requests se utilizará la aplicación de GitHub [CodiumAI PR-Agent (Free)](https://github.com/Codium-ai/pr-agent), que se encargará de realizar la descripción de los cambios producidos y mostrará otra información relevante como una estimación de esfuerzo y un score, además de proponer posibles cambios.
 
 ### Política de versionado
+
 A continuación se definen las reglas para la numeración y el mantenimiento de versiones del proyecto. La versión se expresará en formato **`X.Y.Z`**, donde:
 * **`X`**: Versión Mayor
 * **`Y`**: Versión Menor
 * **`Z`**: Parche
 
-La versión mayor se incrementa cuando se añaden cambios importantes en la funcionalidad de la aplicación que puedan romper la compativilidad con versiones anteriores. Por cada Milestone, también, se realizará un nuevo incremento en la versión mayor.
+La versión mayor se incrementa cuando se añaden cambios importantes en la funcionalidad de la aplicación que puedan romper la compatibilidad con versiones anteriores. Por cada Milestone, también se realizará un nuevo incremento en la versión mayor.
 
-La versión menor se incrementa cuando se añaden nuevas funcionalidades que sean compatible con las versiones anteriores. 
+La versión menor se incrementa cuando se añaden nuevas funcionalidades que sean compatibles con las versiones anteriores.
 
-Los parches se incrementan cuando se realizan corrección de bus o mejoras pequeñas que no agregen nueva funcionalidad.
+Los parches se incrementan cuando se realizan correcciones de bugs o mejoras pequeñas que no agreguen nueva funcionalidad.
 
 **Ejemplo de uso**:
-- Versión 1.0.0: Primera versión del software.
-- Versión 1.1.0: Se agrega una nueva función sin romper la compatibilidad.
-- Versión 1.1.1: Se corrige un error menor, manteniendo la compatibilidad.
-- Versión 2.0.0: Se introduce un cambio mayor que rompe la compatibilidad con versiones anteriores.
+
+    Versión 1.0.0: Primera versión del software.
+    Versión 1.1.0: Se agrega una nueva función sin romper la compatibilidad.
+    Versión 1.1.1: Se corrige un error menor, manteniendo la compatibilidad.
+    Versión 2.0.0: Se introduce un cambio mayor que rompe la compatibilidad con versiones anteriores.
+
+Dada la naturaleza del proyecto, solo se realizará una única versión y será a la entrega del mismo. En caso de seguir avanzando en el proyecto, se irán añadiendo según las circunstancias.
 
 ## Gestión de conflictos
 
 Para abordar la gestión de conflictos, se procederá a seguir estos pasos:
-- Informar: Registrar la incidencia con una descripción clara del problema.
-- Reproducir: Replicar el error en un entorno controlado.
-- Diagnosticar: Investigar la causa raíz del problema.
-- Arreglar: Corregir el error resolviendo la causa, no solo los síntomas. Subir los cambios a preproducción y documentar en el sistema de gestión.
-- Analizar: Aprender de la incidencia y documentar el proceso para evitar errores similares en el futuro.
+- **Informar**: Registrar la incidencia con una descripción clara del problema.
+- **Reproducir**: Replicar el error en un entorno controlado.
+- **Diagnosticar**: Investigar la causa raíz del problema.
+- **Arreglar**: Corregir el error resolviendo la causa, no solo los síntomas. Subir los cambios a preproducción y documentar en el sistema de gestión.
+- **Analizar**: Aprender de la incidencia y documentar el proceso para evitar errores similares en el futuro.
+
+## Declaración de compromisos
+
+Todos los integrantes de este grupo nos comprometemos a trabajar y finalizar este proyecto en el plazo de tiempo establecido haciendo cumplir lo establecido en este acta fundacional.
