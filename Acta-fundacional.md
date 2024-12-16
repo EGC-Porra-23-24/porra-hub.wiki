@@ -166,6 +166,14 @@ Las Pull Requests únicamente requerirán de título, el cual debe ser el mismo 
 
 ![imagen](https://github.com/user-attachments/assets/e4d51231-dc36-4b62-af52-34ad07a64d36)
 
+En el proyecto vamos a utilizar un total de 6 workflows, de los cuales 4 pertenecen a la Integración Continua y 2 al Despleigue Continuo y pasaremos a explicar cada uno de ellos.
+
+- **Auto-format Python files on push**: Workflow dedicado a corregir errores de lint automáticamente después de hacer push a un commit.  
+- **Commits Syntax Checker**: Verifica que los mensajes de los commits sigan el estándar de Conventional Commits.  
+- **Codacy**: Análisis automático de calidad y seguridad del código.  
+- **Tests**: Ejecuta todas las pruebas unitarias y verifica que se superen correctamente.  
+- **Deploy Render**: Despliega la aplicación en [Render](https://render.com/) utilizando la base de datos de [filess.io](https://filess.io/).  
+- **Docker Publish**: Publica el proyecto en [DockerHub](https://hub.docker.com/).  
 
 ### Política de versionado
 
