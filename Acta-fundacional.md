@@ -25,7 +25,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 El siguiente documento tiene como objetivo mostrar las técnicas para la estructura organizacional y para la gestión de la configuración que se llevarán a cabo durante el desarrollo del proyecto.
 
 ## Work Items a implementar
-- **Fakenodo**: Sustituir upload dataset para almacenarlo en local en vez de enviarlo a Zenodo para ahorrar tiempo de espera.
+- **Fakenodo**: Reemplazar las rutas de Zenodo por llamadas a base de datos para sustituir el módulo en upload dataset, para almacenarlo en local en vez de enviarlo a Zenodo para ahorrar tiempo de espera.
 - **Create communities** (HIGH): Posibilidad de listar, ver, buscar, crear, editar y borrar comunidades, y la posibilidad de asignarlas a un dataset cuando se vaya a subir el mismo. Funcionalidad sobre unirse y abandonar una comunidad, así como aceptar o rechazar solicitudes de unión.
 - **Advanced models search** (HIGH):
 - **Download all** (MEDIUM):
