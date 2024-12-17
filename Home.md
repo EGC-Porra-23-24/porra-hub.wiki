@@ -6,8 +6,8 @@
 ## Miembros del grupo
 | Apellidos, Nombre           | Implicación |
 |-----------------------------|-------------|
-| Escobar Sánchez, Alberto    |             |
-| Gómez de Tovar, Jorge       |             |
-| González González, Ignacio  |             |
-| Orta Pérez, Manuel          |             |
-| Rufián Jiménez, Pablo       |             |
+| Escobar Sánchez, Alberto    | 10          |
+| Gómez de Tovar, Jorge       | 10          |
+| González González, Ignacio  | 10          |
+| Orta Pérez, Manuel          | 10          |
+| Rufián Jiménez, Pablo       | 10          |
