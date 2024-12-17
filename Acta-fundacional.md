@@ -6,15 +6,14 @@
 ## Miembros del grupo
 | Apellidos, Nombre           | UVUS       | Commits | LoC | Test | Issues | Work Item |
 |-----------------------------|------------|---------|-----|------|--------|-----------|
-| Escobar Sánchez, Alberto    | albescan1  |         |     |      |        | Sign up validation |
-| Gómez de Tovar, Jorge       | jorgomde   |         |     |      |        | Upload from GitHub / Zip |
-| González González, Ignacio  | igngongon2 |         |     |      |        | Create communities |
-| Orta Pérez, Manuel          | manortper1 |         |     |      |        | Download all |
-| Rufián Jiménez, Pablo       | pabrifjim  |         |     |      |        | Advanced models search |
+| Escobar Sánchez, Alberto    | albescan1  | 14      | 1045|      | 7      | Sign up validation |
+| Gómez de Tovar, Jorge       | jorgomde   | 40      | 3612|      | 9      | Upload from GitHub / Zip |
+| González González, Ignacio  | igngongon2 | 65      | 5430| 31   | 11     | Create communities |
+| Orta Pérez, Manuel          | manortper1 | 25      | 2195| 9    | 10     | Download all |
+| Rufián Jiménez, Pablo       | pabrifjim  | 24      | 909 |      | 11     | Advanced models search |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
-* **Horas**: Número de horas empleadas en el proyecto.
 * **Commits**: Solo contar los commits hechos por miembros del equipo, no los commits previos.
 * **LoC** (líneas de código): Solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros.
 * **Test**: Solo contar los tests realizados por el equipo, nuevos.
