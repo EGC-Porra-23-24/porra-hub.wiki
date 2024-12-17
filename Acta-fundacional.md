@@ -28,7 +28,7 @@ El siguiente documento tiene como objetivo mostrar las técnicas para la estruct
 - **Fakenodo**: Reemplazar las rutas de Zenodo por llamadas a base de datos para sustituirlo el módulo en upload dataset, para almacenarlo en local en vez de enviarlo a Zenodo para ahorrar tiempo de espera.
 - **Create communities** (HIGH): Posibilidad de listar, ver, buscar, crear, editar y borrar comunidades, y la posibilidad de asignarlas a un dataset cuando se vaya a subir el mismo. Funcionalidad sobre unirse y abandonar una comunidad, así como aceptar o rechazar solicitudes de unión.
 - **Advanced models search** (HIGH):
-- **Download all** (MEDIUM):
+- **Download all** (MEDIUM): Botón que descargue todos los datasets disponibles y todos los ficheros de dichos datasets en todos los formatos de descarga disponibles.
 - **Upload from GitHub / Zip** (MEDIUM):Posibilidad de subir un dataset a partir de un archivo en formato zip / Posibilidad de subir un dataset a partir de un zip o directamente los modelos uvl desde un repositorio en github
 - **Sign up validation** (LOW): Verificación de email en la que un usuario tendrá que usar un link enviado por correo para poder registrarse en el sistema
 
