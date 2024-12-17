@@ -10,7 +10,7 @@
 | Gómez de Tovar, Jorge       | jorgomde   | 40      | 3612| 15   | 9      | Upload from GitHub / Zip |
 | González González, Ignacio  | igngongon2 | 65      | 5430| 31   | 11     | Create communities |
 | Orta Pérez, Manuel          | manortper1 | 25      | 2195| 9    | 10     | Download all |
-| Rufián Jiménez, Pablo       | pabrifjim  | 24      | 909 |      | 11     | Advanced models search |
+| Rufián Jiménez, Pablo       | pabrifjim  | 24      | 909 | 11   | 11     | Advanced models search |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
