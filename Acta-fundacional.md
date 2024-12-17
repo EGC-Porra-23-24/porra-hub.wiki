@@ -7,7 +7,7 @@
 | Apellidos, Nombre           | UVUS       | Commits | LoC | Test | Issues | Work Item |
 |-----------------------------|------------|---------|-----|------|--------|-----------|
 | Escobar Sánchez, Alberto    | albescan1  | 14      | 1045|      | 7      | Sign up validation |
-| Gómez de Tovar, Jorge       | jorgomde   | 40      | 3612|      | 9      | Upload from GitHub / Zip |
+| Gómez de Tovar, Jorge       | jorgomde   | 40      | 3612| 15   | 9      | Upload from GitHub / Zip |
 | González González, Ignacio  | igngongon2 | 65      | 5430| 31   | 11     | Create communities |
 | Orta Pérez, Manuel          | manortper1 | 25      | 2195| 9    | 10     | Download all |
 | Rufián Jiménez, Pablo       | pabrifjim  | 24      | 909 |      | 11     | Advanced models search |
@@ -28,7 +28,7 @@ El siguiente documento tiene como objetivo mostrar las técnicas para la estruct
 - **Create communities** (HIGH): Posibilidad de listar, ver, buscar, crear, editar y borrar comunidades, y la posibilidad de asignarlas a un dataset cuando se vaya a subir el mismo. Funcionalidad sobre unirse y abandonar una comunidad, así como aceptar o rechazar solicitudes de unión.
 - **Advanced models search** (HIGH):
 - **Download all** (MEDIUM):
-- **Upload from GitHub / Zip** (MEDIUM):
+- **Upload from GitHub / Zip** (MEDIUM):Posibilidad de subir un dataset a partir de un archivo en formato zip / Posibilidad de subir un dataset a partir de un zip o directamente los modelos uvl desde un repositorio en github
 - **Sign up validation** (LOW): Verificación de email en la que un usuario tendrá que usar un link enviado por correo para poder registrarse en el sistema
 
 ## Estructura organizacional
