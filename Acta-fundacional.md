@@ -6,7 +6,8 @@
 ## Miembros del grupo
 | Apellidos, Nombre           | UVUS       | Commits | LoC | Test | Issues | Work Item |
 |-----------------------------|------------|---------|-----|------|--------|-----------|
-| Escobar Sánchez, Alberto    | albescan1  | 14      | 1045| 9    | 7      | Sign up validation |
+| Escobar Sánchez, Alberto    | albescan1  |         |     | 0    | 2      | Fakenodo  |
+| Escobar Sánchez, Alberto    | albescan1  | 14      | 1045| 9    | 5      | Sign up validation |
 | Gómez de Tovar, Jorge       | jorgomde   | 40      | 3612| 15   | 9      | Upload from GitHub / Zip |
 | González González, Ignacio  | igngongon2 | 65      | 5430| 31   | 11     | Create communities |
 | Orta Pérez, Manuel          | manortper1 | 25      | 2195| 9    | 10     | Download all |
@@ -25,6 +26,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 El siguiente documento tiene como objetivo mostrar las técnicas para la estructura organizacional y para la gestión de la configuración que se llevarán a cabo durante el desarrollo del proyecto.
 
 ## Work Items a implementar
+- **Fakenodo**: Sustituir upload dataset para almacenarlo en local en vez de enviarlo a Zenodo para ahorrar tiempo de espera.
 - **Create communities** (HIGH): Posibilidad de listar, ver, buscar, crear, editar y borrar comunidades, y la posibilidad de asignarlas a un dataset cuando se vaya a subir el mismo. Funcionalidad sobre unirse y abandonar una comunidad, así como aceptar o rechazar solicitudes de unión.
 - **Advanced models search** (HIGH):
 - **Download all** (MEDIUM):
@@ -34,7 +36,6 @@ El siguiente documento tiene como objetivo mostrar las técnicas para la estruct
 ## Estructura organizacional
 
 Se distinguen tres tipos de roles dentro del proyecto: Coordinador, Desarrollador y QA, pudiendo pertenecer o tener responsabilidades dentro de varios roles a la vez.
-
 - **Coordinador**: Encargado de realizar reuniones y asegurar el cumplimiento de la metodología de trabajo.
 - **Desarrollador**: Encargados de implementar el código, resolver errores y cumplir con las funcionalidades definidas.
 - **QA**: Asegura la calidad del producto realizando pruebas y reportando errores.
