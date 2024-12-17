@@ -6,8 +6,7 @@
 ## Miembros del grupo
 | Apellidos, Nombre           | UVUS       | Commits | LoC | Test | Issues | Work Item |
 |-----------------------------|------------|---------|-----|------|--------|-----------|
-| Escobar Sánchez, Alberto    | albescan1  |         |     | 0    | 2      | Fakenodo  |
-| Escobar Sánchez, Alberto    | albescan1  | 14      | 1045| 9    | 5      | Sign up validation |
+| Escobar Sánchez, Alberto    | albescan1  | 14      | 1045| 9    | 7      | Fakenodo, Sign up validation |
 | Gómez de Tovar, Jorge       | jorgomde   | 40      | 3612| 15   | 9      | Upload from GitHub / Zip |
 | González González, Ignacio  | igngongon2 | 65      | 5430| 31   | 11     | Create communities |
 | Orta Pérez, Manuel          | manortper1 | 25      | 2195| 9    | 10     | Download all |
